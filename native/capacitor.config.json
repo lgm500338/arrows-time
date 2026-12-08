@@ -1,0 +1,7 @@
+{
+  "appId": "net.ideafusionlab.arrowmelody",
+  "appName": "애로우멜로디",
+  "webDir": "www",
+  "backgroundColor": "#07070d",
+  "android": { "backgroundColor": "#07070d" }
+}
