@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "net.ideafusionlab.arrowmelody"
+    namespace = "net.ideafusionlab.melodyline"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "net.ideafusionlab.arrowmelody"
+        applicationId "net.ideafusionlab.melodyline"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

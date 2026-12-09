@@ -1,4 +1,4 @@
-package net.ideafusionlab.arrowmelody;
+package net.ideafusionlab.melodyline;
 
 import com.getcapacitor.BridgeActivity;
 
