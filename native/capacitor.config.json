@@ -1,0 +1,7 @@
+{
+  "appId": "net.ideafusionlab.melodyline",
+  "appName": "Melody Line",
+  "webDir": "www",
+  "backgroundColor": "#07070d",
+  "android": { "backgroundColor": "#07070d" }
+}
