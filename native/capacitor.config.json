@@ -3,5 +3,16 @@
   "appName": "Melody Line",
   "webDir": "www",
   "backgroundColor": "#07070d",
-  "android": { "backgroundColor": "#07070d" }
+  "android": {
+    "backgroundColor": "#07070d"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 700,
+      "launchAutoHide": true,
+      "launchFadeOutDuration": 200,
+      "backgroundColor": "#07070d",
+      "showSpinner": false
+    }
+  }
 }
