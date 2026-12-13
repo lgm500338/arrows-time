@@ -23,7 +23,11 @@ swap("let lpT=0;$('#titleBtn').addEventListener('pointerdown',()=>{lpT=setTimeou
   "let lpT=0;false&&$('#titleBtn').addEventListener('pointerdown',()=>{lpT=setTimeout(");
 // bridge.js는 게임 코드보다 먼저 불러요.
 swap('</head>', '<script src="bridge.js"></script>\n</head>');
+// 앱 시작 로딩 화면(검정 배경 + 작은 로고 + 5칸 로딩바)을 <body> 바로 뒤에 넣어요. 안드로이드 앱에서만 보여요.
+if (!/<body[^>]*>/.test(html)) throw new Error('index.html에서 <body>를 찾지 못함');
+html = html.replace(/<body[^>]*>/, m => m + '\n' + fs.readFileSync(path.join(__dirname, 'splash-loader.html'), 'utf8'));
 fs.writeFileSync(path.join(out, 'index.html'), html);
+fs.copyFileSync(path.join(__dirname, 'splash-logo.png'), path.join(out, 'splash-logo.png'));
 fs.copyFileSync(path.join(__dirname, 'bridge.js'), path.join(out, 'bridge.js'));
 fs.mkdirSync(path.join(out, 'fonts'));
 fs.copyFileSync(path.join(__dirname, 'fonts', 'Jua.ttf'), path.join(out, 'fonts', 'Jua.ttf'));
